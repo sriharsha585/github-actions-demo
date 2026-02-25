@@ -1,23 +1,14 @@
 name: My First Workflow
 
-on:
-  push:
-    branches:
-      - main
+on: push
 
 jobs:
-  build:
+  job1:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout code
-        uses: actions/checkout@v4
-
-      - name: Print message
-        run: echo "Hello from Github Actions"
-
-      - name: Show files
-        run: ls -l
-
-      - name: Date
-        run: date
+      - run: echo "Running job 1"
+      - run: sleep 10
+  job2:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Running job 2"
