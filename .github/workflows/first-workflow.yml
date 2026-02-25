@@ -18,3 +18,6 @@ jobs:
 
       - name: Show files
         run: ls -l
+
+      - name: Date
+        run: date
